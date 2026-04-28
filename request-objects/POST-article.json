@@ -1,0 +1,10 @@
+{
+    "article": {
+        "title": "Test New Cricket",
+        "description": "Cricket",
+        "body": "Cricket is the most popular games in south asia.",
+        "tagList": [
+            "cricket"
+        ]
+    }
+}
